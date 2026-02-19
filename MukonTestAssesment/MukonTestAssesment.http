@@ -1,0 +1,6 @@
+@MukonTestAssesment_HostAddress = http://localhost:5127
+
+GET {{MukonTestAssesment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
